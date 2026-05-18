@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring accessors="true" comment="Delete element from project &apos;mvcone&apos;&#x0D;&#x0A;- Original project: &apos;mvcone&apos;&#x0D;&#x0A;- Original element: &apos;mvcone/src/main/java/com.training.controller&apos;" description="Delete element" element1="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.training.controller" element2="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.training" element3="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com" elements="3" flags="589830" id="org.eclipse.jdt.ui.delete" resources="0" stamp="1777274455337" subPackages="false" version="1.0"/>
+</session>

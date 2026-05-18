@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+          http://www.springframework.org/schema/beans
+          http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+	<bean id="employee" class="com.training.model.Employee"/>
+	
+	<bean id="e1" class="com.training.model.Employee"/>
+	
+	<bean id="student" class="com.training.model.Student">
+		<property name="rollNo" value="123" />
+		<property name="name" value="Yuvraj Singh"/>
+	</bean>
+	
+	<bean id="st" class="com.training.model.Student">
+		<constructor-arg value="456" type="int"/>
+		<constructor-arg value="Raina" type="String"/>
+		
+	</bean>
+	
+	<bean id="address" class = "com.training.model.Address">
+		<property name="street" value="10 Downing Street" />
+		<property name="city" value="London" />
+	</bean>
+	
+	<bean id="myemp" class = "com.training.model.Employee">
+		<property name="empId" value="224"/>
+		<property name="name" value="vaibhav"/>
+		<property name="address" ref="address"/>
+	</bean>
+	
+	<bean id="mystudent" class = "com.training.model.Student">
+		<property name="rollNo" value="443"/>
+		<property name="name" value="vaibhav"/>
+		<property name="address" ref="address"/>
+	</bean>
+</beans>

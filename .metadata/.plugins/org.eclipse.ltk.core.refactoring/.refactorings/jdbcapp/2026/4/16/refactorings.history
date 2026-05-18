@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Move element &apos;InMemoryApp.java&apos; to &apos;com.training.myjdbcapp.App.java&apos;&#x0D;&#x0A;- Original project: &apos;jdbcapp&apos;&#x0D;&#x0A;- Destination element: &apos;com.training.myjdbcapp.App.java&apos;&#x0D;&#x0A;- Original element: &apos;com.training.jdbcapp.InMemoryApp.java&apos;&#x0D;&#x0A;- Update references to refactored element" description="Move compilation unit" destination="=myjdbcapp/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.training.myjdbcapp{App.java" element1="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.training.jdbcapp{InMemoryApp.java" files="0" flags="589830" folders="0" id="org.eclipse.jdt.ui.move" patterns="*" policy="org.eclipse.jdt.ui.moveResources" qualified="false" references="true" stamp="1776407232390" units="1" version="1.0"/>
+</session>

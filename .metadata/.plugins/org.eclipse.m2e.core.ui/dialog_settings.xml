@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="MavenProjectWizardLocationPage">
+		<list key="location">
+			<item value="C:\aprilworkspace\mvctwo"/>
+			<item value="C:\aprilworkspace\htwoapp\src\main\java\com\training\model\BREmployee.java"/>
+			<item value="C:\aprilworkspace\helloweb"/>
+			<item value="C:\aprilworkspace\day5proj"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArchetypePage">
+		<item key="catalog" value="internal"/>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="Maven2ProjectWizardArchifactPage">
+		<list key="package">
+			<item value="com.training.employeeweb"/>
+			<item value="com.training.mvctwo"/>
+			<item value="com.training.mvcone"/>
+			<item value="com.training.stwoapp"/>
+			<item value="com.training.soneapp"/>
+			<item value="com.training.hthreeapp"/>
+			<item value="com.training.htwoapp"/>
+			<item value="com.training.honeapp"/>
+			<item value="com.training.firstweb"/>
+			<item value="com.training.daoapp"/>
+			<item value="com.training.myjdbcapp"/>
+			<item value="com.training.staticapp"/>
+			<item value="com.training.ioapp"/>
+			<item value="com.training.collectionapp"/>
+			<item value="com.training.helloweb"/>
+		</list>
+		<list key="groupId">
+			<item value="com.training"/>
+		</list>
+		<list key="artifactId">
+			<item value="employeeweb"/>
+			<item value="mvctwo"/>
+			<item value="mvcone"/>
+			<item value="stwoapp"/>
+			<item value="soneapp"/>
+			<item value="hthreeapp"/>
+			<item value="htwoapp"/>
+			<item value="honeapp"/>
+			<item value="firstweb"/>
+			<item value="daoapp"/>
+			<item value="myjdbcapp"/>
+			<item value="staticapp"/>
+			<item value="ioapp"/>
+			<item value="collectionapp"/>
+			<item value="helloweb"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArtifactPage">
+		<list key="groupId">
+		</list>
+		<list key="name">
+		</list>
+		<list key="artifactId">
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="org.eclipse.m2e.core.pom.overview">
+		<list key="ciManagementUrl">
+		</list>
+		<list key="ciManagementSystem">
+		</list>
+		<list key="issueManagementSystem">
+		</list>
+		<list key="issueManagementUrl">
+		</list>
+	</section>
+	<section name="org.eclipse.m2e.core.pom.dependencies">
+	</section>
+	<section name="MavenProjectImportWizardPage">
+		<list key="rootDirectory">
+			<item value="C:\Users\Achalla Ramakrishna\Downloads\spring-rest-api\spring-rest-api"/>
+			<item value="C:\Users\Achalla Ramakrishna\Downloads\helloapp\helloapp"/>
+			<item value="C:\Users\Achalla Ramakrishna\Downloads\newdemo\newdemo"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+</section>

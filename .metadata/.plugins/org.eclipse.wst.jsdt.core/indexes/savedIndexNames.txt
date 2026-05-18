@@ -1,0 +1,11 @@
+INDEX VERSION 1.4+C:\aprilworkspace\.metadata\.plugins\org.eclipse.wst.jsdt.core\indexes
+3854824453.index
+3601361971.index
+1834211686.index
+2357782171.index
+392122968.index
+472082089.index
+2130632836.index
+47590907.index
+2347942516.index
+2096717519.index
